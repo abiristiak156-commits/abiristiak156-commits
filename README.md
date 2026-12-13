@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Istiak 👋
 
-<!--
-**abiristiak156-commits/abiristiak156-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Undergraduate Researcher & Developer | Information and Communication Engineering (ICE)
+**Bangladesh Army University of Engineering & Technology (BAUET)**
 
-Here are some ideas to get you started:
+I am passionate about building research-driven, end-to-end engineering systems bridging **Next-Generation Wireless Communications (6G)**, **Autonomous Robotics**, **Artificial Intelligence**, and **Full-Stack Web Engineering**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Live Engineering & Research Projects
+
+| # | Project Title | Domain & Core Tech | Live Interactive App | Source Code |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | **Nirapod Natore (নিরাপদ নাটোর)** | Full-Stack AI Legal Aid, ML Risk Prediction, Gemini 2.5 Flash, SHA-256 Vault | [🌐 Live Web App (PWA)](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **2** | **6G THz Channel Estimation Simulator** | 6G Wireless Communications, Deep Learning (`6G-DNN`), NMSE & BER Analysis | [📡 Live Research Lab](https://streamlit.app) | [📂 GitHub Repo](https://github.com) |
+| **3** | **Autonomous Robot & 2D LiDAR Simulator** | Robotics Navigation, A* vs. Dijkstra Path Planning, 360° LiDAR Ray-Casting | [🤖 Live Robotics Lab](https://streamlit.app) | [📂 GitHub Repo](https://github.com) |
+---
+
+### 🛠️ Technical Skills & Research Interests
+* **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
+* **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
+* **Web & Cloud Deployment:** Next.js, React, FastAPI, Streamlit, Vercel, Render, Git/GitHub
