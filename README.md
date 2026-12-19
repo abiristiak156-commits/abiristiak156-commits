@@ -18,6 +18,9 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | 5 | **Multi-UAV Drone Swarm & 3D Trajectory Optimizer** | Autonomous Robotics, APF Collision Avoidance, 3D Isometric Projection | [🚀 Live Swarm Lab](https://vercel.app) | [📁 GitHub Repo](https://github.com) |
 | 6 | **Real-Time ECG Arrhythmia & Biomedical AI Monitor** | Biomedical DSP, Pan-Tompkins QRS, 1D-CNN AAMI Classifier | [🚀 Live ECG Monitor](https://vercel.app) | [📁 GitHub Repo](https://github.com) |
 | 7 | **6G NTN & LEO Satellite Link Budget Simulator** | 3GPP 6G NTN, Sub-THz (140 GHz), Doppler Shift, IQ Constellation | [🚀 Live 6G NTN Lab](https://vercel.app) | [📁 GitHub Repo](https://github.com) |
+| **8** | **AEGIS-C4I: Tactical C2 & MEDEVAC System** | Acoustic TDOA Localization, ML Cyber-Defense (IDS), MEDEVAC Routing | [🚀 Live Tactical C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **9** | **SPECTRA-Q: Cognitive Anti-Jamming Mesh** | Cognitive Electronic Warfare (FHSS), MANET Routing, Post-Quantum Crypto | [🚀 Live Comm Lab](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **10** | **SAR-EYE: Satellite Tactical Change Detection** | Computer Vision, Siamese Neural Network, Border Threat Surveillance | [🚀 Live Vision Lab](https://github.com) | [📂 GitHub Repo](https://github.com) |
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
