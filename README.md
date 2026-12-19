@@ -25,4 +25,5 @@ I am passionate about building research-driven, end-to-end engineering systems b
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
 * **Web & Cloud Deployment:** Next.js, React, FastAPI, Streamlit, Vercel, Render, Git/GitHub
+* * **Defense Tech & Tactical Systems:** Acoustic TDOA Localization, Cognitive Electronic Warfare (EW), MANET Routing, Post-Quantum Cryptography (`CRYSTALS-Kyber`), Isolation Forest IDS
 
