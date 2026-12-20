@@ -24,6 +24,7 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **11** | **VANGUARD-ISR: Satellite & Convoy AI** | Satellite Change Detection, Thermal Camo-Breaking, GPS-Denied Navigation | [🚀 Live ISR Lab](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **12** | **TRIDENT-C4I: Maritime & Underwater C2** | Underwater SONAR, Acoustic Modem, Anti-Piracy Radar, Naval SAR Optimizer | [🚀 Live Naval C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **13** | **POSEIDON-AEGIS: Naval Combat & Fleet Defense** | Missile EW, Torpedo Decoy AI, UUV Mine-Hunting, Quantum Link, Naval SCADA | [🚀 Live Fleet Defense](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **14** | **NEPTUNE-STRIKE: Coastal Radar & USV C2** | OTH Coastal Radar, Satellite SAR, EEZ Guard, Channel Equalizer, USV Patrol | [🚀 Live Coastal C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
