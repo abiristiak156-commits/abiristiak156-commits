@@ -22,6 +22,7 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **9** | **SPECTRA-Q: Cognitive Anti-Jamming Mesh** | Cognitive Electronic Warfare (FHSS), MANET Routing, Post-Quantum Crypto | [🚀 Live Comm Lab](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **10** | **SAR-EYE: Satellite Tactical Change Detection** | Computer Vision, Siamese Neural Network, Border Threat Surveillance | [🚀 Live Vision Lab](https://github.com) | [📂 GitHub Repo](https://github.com) |
 | **11** | **VANGUARD-ISR: Satellite & Convoy AI** | Satellite Change Detection, Thermal Camo-Breaking, GPS-Denied Navigation | [🚀 Live ISR Lab](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **12** | **TRIDENT-C4I: Maritime & Underwater C2** | Underwater SONAR, Acoustic Modem, Anti-Piracy Radar, Naval SAR Optimizer | [🚀 Live Naval C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
