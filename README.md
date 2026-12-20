@@ -20,12 +20,11 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | 7 | **6G NTN & LEO Satellite Link Budget Simulator** | 3GPP 6G NTN, Sub-THz (140 GHz), Doppler Shift, IQ Constellation | [🚀 Live 6G NTN Lab](https://vercel.app) | [📁 GitHub Repo](https://github.com) |
 | **8** | **AEGIS-C4I: Tactical C2 & MEDEVAC System** | Acoustic TDOA Localization, ML Cyber-Defense (IDS), MEDEVAC Routing | [🚀 Live Tactical C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **9** | **SPECTRA-Q: Cognitive Anti-Jamming Mesh** | Cognitive Electronic Warfare (FHSS), MANET Routing, Post-Quantum Crypto | [🚀 Live Comm Lab](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
-| **10** | **SAR-EYE: Satellite Tactical Change Detection** | Computer Vision, Siamese Neural Network, Border Threat Surveillance | [🚀 Live Vision Lab](https://github.com) | [📂 GitHub Repo](https://github.com) |
-| **11** | **VANGUARD-ISR: Satellite & Convoy AI** | Satellite Change Detection, Thermal Camo-Breaking, GPS-Denied Navigation | [🚀 Live ISR Lab](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
-| **12** | **TRIDENT-C4I: Maritime & Underwater C2** | Underwater SONAR, Acoustic Modem, Anti-Piracy Radar, Naval SAR Optimizer | [🚀 Live Naval C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
-| **13** | **POSEIDON-AEGIS: Naval Combat & Fleet Defense** | Missile EW, Torpedo Decoy AI, UUV Mine-Hunting, Quantum Link, Naval SCADA | [🚀 Live Fleet Defense](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
-| **14** | **NEPTUNE-STRIKE: Coastal Radar & USV C2** | OTH Coastal Radar, Satellite SAR, EEZ Guard, Channel Equalizer, USV Patrol | [🚀 Live Coastal C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
-
+| **10** | **VANGUARD-ISR: Satellite & Convoy AI** | Satellite Change Detection, Thermal Camo-Breaking, GPS-Denied Navigation | [🚀 Live ISR Lab](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **11** | **TRIDENT-C4I: Maritime & Underwater C2** | Underwater SONAR, Acoustic Modem, Anti-Piracy Radar, Naval SAR Optimizer | [🚀 Live Naval C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **12** | **POSEIDON-AEGIS: Naval Combat & Fleet Defense** | Missile EW, Torpedo Decoy AI, UUV Mine-Hunting, Quantum Link, Naval SCADA | [🚀 Live Fleet Defense](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **13** | **NEPTUNE-STRIKE: Coastal Radar & USV C2** | OTH Coastal Radar, Satellite SAR, EEZ Guard, Channel Equalizer, USV Patrol | [🚀 Live Coastal C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+🤝 **Collaborative Defense & Telecom Research (Projects 8–13):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
