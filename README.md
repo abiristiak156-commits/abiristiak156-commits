@@ -24,6 +24,7 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **11** | **TRIDENT-C4I: Maritime & Underwater C2** | Underwater SONAR, Acoustic Modem, Anti-Piracy Radar, Naval SAR Optimizer | [🚀 Live Naval C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **12** | **POSEIDON-AEGIS: Naval Combat & Fleet Defense** | Missile EW, Torpedo Decoy AI, UUV Mine-Hunting, Quantum Link, Naval SCADA | [🚀 Live Fleet Defense](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **13** | **NEPTUNE-STRIKE: Coastal Radar & USV C2** | OTH Coastal Radar, Satellite SAR, EEZ Guard, Channel Equalizer, USV Patrol | [🚀 Live Coastal C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **15** | **VALKYRIE-AEGIS: BAF Tactical Data Link & C2** | Multi-Jet TDL, Hill-Terrain Radar, Airborne EW, Quantum IFF, Base C-UAS | [🚀 Live Air C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 🤝 **Collaborative Defense & Telecom Research (Projects 8–13):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
