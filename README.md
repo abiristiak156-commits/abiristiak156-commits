@@ -27,6 +27,10 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **15** | **VALKYRIE-AEGIS: BAF Tactical Data Link & C2** | Multi-Jet TDL, Hill-Terrain Radar, Airborne EW, Quantum IFF, Base C-UAS | [🚀 Live Air C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **16** | **BENGAL-SKYNET: Joint Air-Sea AWACS & HAPS** | Air-Sea Radar Fusion, 20km HAPS Relay, Predictive Avionics, Combat SAR | [🚀 Live SkyNet C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **16** | **FALCON-STRIKE AI: BVR & Loyal Wingman C2** | BVR Missile NEZ, Loyal Wingman Swarm, Phantom Decoys, Hypersonic Warning | [🚀 Live Combat C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **17** | **SIMANTO-AEGIS: BGB Smart Border & BOP C2** | Seismic Perimeter, Off-Grid LoRa Mesh, Hill UAV Swarm, Counter-Drone | [🚀 Live Border C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **18** | **NAF-SUNDARBAN-WATCH: Riverine & Mangrove AI** | Naf River Radar, Sundarban Sonar, Thermal-LiDAR, Hotspot Forecast | [🚀 Live Riverine C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **19** | **BORDER-SHIELD-X: Tunnel & Checkpost AI** | GPR Tunnel Radar, Zero-Casualty AI, Offline Biometrics, Quantum Vault | [🚀 Live Checkpost C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+
 🤝 **Collaborative Defense & Telecom Research (Projects 8–13):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
