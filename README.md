@@ -31,7 +31,7 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **18** | **NAF-SUNDARBAN-WATCH: Riverine & Mangrove AI** | Naf River Radar, Sundarban Sonar, Thermal-LiDAR, Hotspot Forecast | [🚀 Live Riverine C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **19** | **BORDER-SHIELD-X: Tunnel & Checkpost AI** | GPR Tunnel Radar, Zero-Casualty AI, Offline Biometrics, Quantum Vault | [🚀 Live Checkpost C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 
-🤝 **Collaborative Defense & Telecom Research (Projects 8–13):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
+🤝 **Collaborative Defense & Telecom Research (Projects 8–19):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
