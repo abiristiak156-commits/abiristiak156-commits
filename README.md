@@ -32,7 +32,7 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **19** | **BORDER-SHIELD-X: Tunnel & Checkpost AI** | GPR Tunnel Radar, Zero-Casualty AI, Offline Biometrics, Quantum Vault | [🚀 Live Checkpost C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **20** | **NETRA-SHIELD: Cyber-Intel & Counter-Espionage** | RF Bug Detector, Deepfake Forensics, OSINT Radar, Quantum Vault | [🚀 Live Intel C4I](https://netra-shield-w1cz.vercel.app/) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/NETRA-SHIELD) |
 
-🤝 **Collaborative Defense & Telecom Research (Projects 8–19):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
+🤝 **Collaborative Defense & Telecom Research (Projects 8–20):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
 ### 🛠️ Technical Skills & Research Interests
 * **Programming & Simulation:** Python, C++, NumPy, Matplotlib, Scikit-Learn
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
