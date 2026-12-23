@@ -30,6 +30,7 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **17** | **SIMANTO-AEGIS: BGB Smart Border & BOP C2** | Seismic Perimeter, Off-Grid LoRa Mesh, Hill UAV Swarm, Counter-Drone | [🚀 Live Border C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **18** | **NAF-SUNDARBAN-WATCH: Riverine & Mangrove AI** | Naf River Radar, Sundarban Sonar, Thermal-LiDAR, Hotspot Forecast | [🚀 Live Riverine C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
 | **19** | **BORDER-SHIELD-X: Tunnel & Checkpost AI** | GPR Tunnel Radar, Zero-Casualty AI, Offline Biometrics, Quantum Vault | [🚀 Live Checkpost C2](https://vercel.app) | [📂 GitHub Repo](https://github.com) |
+| **20** | **NETRA-SHIELD: Cyber-Intel & Counter-Espionage** | RF Bug Detector, Deepfake Forensics, OSINT Radar, Quantum Vault | [🚀 Live Intel C4I](https://netra-shield-w1cz.vercel.app/) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/NETRA-SHIELD) |
 
 🤝 **Collaborative Defense & Telecom Research (Projects 8–19):** Co-ideated with **Nusrat Jahan Orin** (*Department of ICE, BAUET*).
 ### 🛠️ Technical Skills & Research Interests
