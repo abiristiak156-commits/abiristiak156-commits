@@ -38,4 +38,10 @@ I am passionate about building research-driven, end-to-end engineering systems b
 * **Wireless & Robotics:** 6G Terahertz Channel Modeling, Massive MIMO, A* Path Planning, Occupancy Grid Mapping, 2D LiDAR Ray-Casting
 * **Web & Cloud Deployment:** Next.js, React, FastAPI, Streamlit, Vercel, Render, Git/GitHub
 * * **Defense Tech & Tactical Systems:** Acoustic TDOA Localization, Cognitive Electronic Warfare (EW), MANET Routing, Post-Quantum Cryptography (`CRYSTALS-Kyber`), Isolation Forest IDS
+---
 
+### 🛡️ VVIP Protection & Special Security Engineering (Grand Finale)
+
+| # | Project Name | Core Technologies & Focus | Live Demo | Source Code |
+| :--- | :--- | :--- | :--- | :--- |
+| **21** | **GARUDA-MOTORCADE: VVIP Protection C4I** | 150m RCIED RF Dome, Dynamic Safe Route, Vehicle CAN-Bus Firewall, Decoy OPSEC | [🚀 Live VVIP C4I](https://garuda-motorcade.vercel.app/) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/GARUDA-MOTORCADE) 
