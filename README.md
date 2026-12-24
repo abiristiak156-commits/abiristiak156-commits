@@ -45,3 +45,10 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | # | Project Name | Core Technologies & Focus | Live Demo | Source Code |
 | :--- | :--- | :--- | :--- | :--- |
 | **21** | **GARUDA-MOTORCADE: VVIP Protection C4I** | 150m RCIED RF Dome, Dynamic Safe Route, Vehicle CAN-Bus Firewall, Decoy OPSEC | [🚀 Live VVIP C4I](https://garuda-motorcade.vercel.app/) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/GARUDA-MOTORCADE) 
+---
+
+### ⚖️ Empirical Legal Analytics & Social Policy Engineering
+
+| # | Project Name | Core Technologies & Focus | Live Demo | Source Code |
+| :--- | :--- | :--- | :--- | :--- |
+| **22** | **NYAYA-ANALYTICS: Legal Policy & Reform Auditor** | Empirical BBS/Natore Data (Ch.4–7), WCRPA 180-Day Tracker, Loophole Auditor | [🚀 Live Policy Lab](https://nyaya-analytics.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/NYAYA-ANALYTICS) |
