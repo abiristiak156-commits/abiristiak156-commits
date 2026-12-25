@@ -52,3 +52,11 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | # | Project Name | Core Technologies & Focus | Live Demo | Source Code |
 | :--- | :--- | :--- | :--- | :--- |
 | **22** | **NYAYA-ANALYTICS: Legal Policy & Reform Auditor** | Empirical BBS/Natore Data (Ch.4–7), WCRPA 180-Day Tracker, Loophole Auditor | [🚀 Live Policy Lab](https://nyaya-analytics.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/NYAYA-ANALYTICS) |
+---
+
+### 🌱 Smart Agriculture & Biomedical Engineering AI
+
+| # | Project Name | Core Technologies & Focus | Live Demo | Source Code |
+| :--- | :--- | :--- | :--- | :--- |
+| **23** | **CHALAN-AGRI-SHIELD: Precision Agri & Flood C2** | FAO-56 Irrigation, Muskingum Flood Routing, Multi-Spectral NDVI, LoRaWAN | [🚀 Live Agri C2](https://chalan-agri-shield.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/CHALAN-AGRI-SHIELD) |
+| **24** | **MED-PULSE-AI v3.0: Clinical DSP & Telemedicine** | Pan-Tompkins HRV, NEWS2 & Shock AI, Dosage Calc, Bangla Voice & HL7 FHIR | [🚀 Live Med C2](https://med-pulse-ai.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/MED-PULSE-AI) |
