@@ -60,3 +60,5 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | :--- | :--- | :--- | :--- | :--- |
 | **23** | **CHALAN-AGRI-SHIELD: Precision Agri & Flood C2** | FAO-56 Irrigation, Muskingum Flood Routing, Multi-Spectral NDVI, LoRaWAN | [🚀 Live Agri C2](https://chalan-agri-shield.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/CHALAN-AGRI-SHIELD) |
 | **24** | **MED-PULSE-AI v3.0: Clinical DSP & Telemedicine** | Pan-Tompkins HRV, NEWS2 & Shock AI, Dosage Calc, Bangla Voice & HL7 FHIR | [🚀 Live Med C2](https://med-pulse-ai.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/MED-PULSE-AI) |
+
+| **25** | **TAKASHIELD-FINSEC v2.0: 8-Module FinTech C2** | Fraud AI, SIM-Swap, Mule Graph, Vishing Biometrics, Phishing Guard & BFIU STR | [🚀 Live FinSec C2](https://takashield-finsec.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/TAKASHIELD-FINSEC) |
