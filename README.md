@@ -64,3 +64,11 @@ I am passionate about building research-driven, end-to-end engineering systems b
 | **25** | **TAKASHIELD-FINSEC v2.0: 8-Module FinTech C2** | Fraud AI, SIM-Swap, Mule Graph, Vishing Biometrics, Phishing Guard & BFIU STR | [🚀 Live FinSec C2](https://takashield-finsec.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/TAKASHIELD-FINSEC) |
 
 | **26** | **AETHER-6G-THZ: 6G Sub-THz, RIS & ISAC Twin** | 300 GHz Channel, RIS Meta-Surface, 1024-MIMO, ISAC Radar, 3D NTN & QKD | [🚀 Live 6G Twin](https://aether-6g-thz.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/AETHER-6G-THZ) |
+
+---
+
+### 🎮 Interactive Mobile & Web Games
+
+| # | Game Title | Engine & Features | Play / Download | Source Code |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | **CYBER-DRIFT 3D: Nitro Racing App** | Pseudo-3D Canvas Engine, Web Audio Synth, Touch Controls & Full-Screen APK | [🏎️ Play Game](https://cyber-drift-3d-psi.vercel.app) | [📂 GitHub Repo](https://github.com/abiristiak156-commits/CYBER-DRIFT-3D) |
